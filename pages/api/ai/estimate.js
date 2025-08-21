@@ -1,0 +1,1 @@
+export default (req,res)=>{ const {text=''}=req.body||{}; let price=450000; if(text.includes('کولر')) price=700000; res.json({ ok:true, price }) }
